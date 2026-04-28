@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aither — Marketing Etico</title>
+  <meta name="description" content="Costruiamo, consolidiamo e ottimizziamo l'identità di marketing della tua azienda. Strategia solida, relazioni virtuose, business sano.">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="SVG/AIT - logo colori su chiaro.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,300;1,6..12,400&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Aither srls",
+    "description": "Consulenza marketing strategica. Costruiamo, consolidiamo e ottimizziamo l'identità di marketing della tua azienda.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Giorgio Regnoli 10A",
+      "addressLocality": "Forlì",
+      "addressRegion": "FC",
+      "postalCode": "47121",
+      "addressCountry": "IT"
+    },
+    "email": "hello@aither.it",
+    "url": "https://aither.it",
+    "vatID": "04725290409"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Cosa vi distingue da un'agenzia di marketing tradizionale?","acceptedAnswer":{"@type":"Answer","text":"Non vendiamo servizi o pacchetti. Costruiamo una relazione strategica: capiamo il business in profondità, progettiamo su misura, affianchiamo nel tempo. Il valore che aggiungiamo è umano prima ancora che tecnico — e utilizziamo l'intelligenza artificiale per essere più veloci senza perdere profondità."}},
+      {"@type":"Question","name":"Con che tipo di aziende lavorate?","acceptedAnswer":{"@type":"Answer","text":"Realtà di livello medio-alto, serie e orientate al risultato. Imprenditori e manager che cercano profondità di analisi e una relazione professionale di qualità — non solo esecuzione."}},
+      {"@type":"Question","name":"Come si struttura il primo contatto?","acceptedAnswer":{"@type":"Answer","text":"Una conversazione. Niente brief formali, niente moduli. Ci raccontate la vostra realtà, noi vi raccontiamo come potremmo lavorare insieme. Poi decidiamo entrambi se ha senso andare avanti."}},
+      {"@type":"Question","name":"Operate solo in Italia?","acceptedAnswer":{"@type":"Answer","text":"Prevalentemente in Italia, ma la natura del nostro lavoro — strategia, formazione, consulenza — ci permette di lavorare con realtà in tutta Europa."}},
+      {"@type":"Question","name":"Come integrate l'intelligenza artificiale nel vostro lavoro?","acceptedAnswer":{"@type":"Answer","text":"Come strumento, non come sostituto. L'AI ci permette di essere più veloci nell'analisi e più precisi nella produzione. Le decisioni strategiche e relazionali rimangono sempre umane — ed è lì che si costruisce il vero valore."}},
+      {"@type":"Question","name":"Cosa significa avere un'identità di brand frammentata?","acceptedAnswer":{"@type":"Answer","text":"Significa materiali visivi non coerenti, toni di voce diversi su canali diversi, messaggi che cambiano a seconda di chi li ha scritti. Succede spesso alle aziende che crescono velocemente senza una strategia di brand definita — ed è uno dei problemi che risolviamo più spesso."}},
+      {"@type":"Question","name":"Quanto dura tipicamente una collaborazione?","acceptedAnswer":{"@type":"Answer","text":"Dipende dal progetto. Una definizione di brand identity richiede settimane. Un affiancamento strategico può durare anni. Non proponiamo contratti standard: definiamo insieme l'orizzonte temporale che ha senso per voi."}},
+      {"@type":"Question","name":"Siete la scelta giusta per tutti?","acceptedAnswer":{"@type":"Answer","text":"No. Se cercate un'agenzia che esegua in fretta senza troppe domande, non siamo noi. Se volete costruire qualcosa di solido con qualcuno che si prende cura davvero della vostra realtà — e che ha il coraggio di dirvi quando qualcosa non funziona — probabilmente sì."}}
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --dark:  #141D31;
+      --dark2: #1A2540;
+      --blue:  #528BC9;
+      --gold:  #D4AF37;
+      --gold2: #B8961E;
+      --pearl: #E0E5EC;
+      --cream: #F7F6F2;
+      --white: #FFFFFF;
+      --muted: #8892A4;
+      --tf: "Baskerville", "Libre Baskerville", Georgia, serif;
+      --bf: "Nunito Sans", system-ui, sans-serif;
+      --stellar: url("JPG interessanti per immagine coordinata/AIT - fondo stellare.jpg");
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--bf); background: var(--dark); color: var(--white); overflow-x: hidden; }
+
+    /* ── Utility ── */
+    .label {
+      font-family: var(--bf);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .gold-line {
+      display: block;
+      width: 2.5rem;
+      height: 1.5px;
+      background: var(--gold);
+      margin-bottom: 1.6rem;
+    }
+
+    /* ── Scroll reveal ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .22s; }
+    .reveal-delay-3 { transition-delay: .34s; }
+    .reveal-delay-4 { transition-delay: .46s; }
+
+    /* ════════════════════════════════════════
+       NAV
+    ════════════════════════════════════════ */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 1rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background .4s, backdrop-filter .4s, box-shadow .4s;
+    }
+    nav.scrolled {
+      background: rgba(20, 29, 49, .92);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 1px 0 rgba(212,175,55,.15);
+    }
+    .nav-logo img { height: 52px; display: block; }
+    .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+    .nav-links a {
+      font-family: var(--bf);
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--pearl);
+      text-decoration: none;
+      opacity: .75;
+      transition: opacity .2s, color .2s;
+    }
+    .nav-links a:hover { opacity: 1; color: var(--gold); }
+
+    /* ════════════════════════════════════════
+       HERO — stellar background, parallax
+    ════════════════════════════════════════ */
+    #hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 8rem 3rem 5rem;
+      background-image:
+        linear-gradient(to right, rgba(20,29,49,.88) 42%, rgba(20,29,49,.35) 100%),
+        var(--stellar);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .hero-symbol {
+      position: absolute;
+      right: -4%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 52vw;
+      max-width: 680px;
+      opacity: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .hero-content { position: relative; z-index: 2; max-width: 760px; }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2.4rem;
+    }
+    .hero-eyebrow span {
+      font-family: var(--bf);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 2rem;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero-h1 {
+      font-family: var(--tf);
+      font-size: clamp(2.8rem, 6vw, 5.4rem);
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 1.6rem;
+    }
+    .hero-h1 em { font-style: italic; color: var(--gold); }
+
+    .hero-subline {
+      font-family: var(--tf);
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      font-style: italic;
+      color: var(--pearl);
+      opacity: .85;
+      margin-bottom: 3rem;
+      max-width: 520px;
+      line-height: 1.65;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      padding: .9rem 2.4rem;
+      background: transparent;
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      font-family: var(--bf);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background .25s, color .25s;
+    }
+    .hero-cta:hover { background: var(--gold); color: var(--dark); }
+    .hero-cta svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 2.4rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .5rem;
+      opacity: .35;
+      animation: bounce 2.2s ease-in-out infinite;
+    }
+    .hero-scroll-hint span {
+      font-size: .65rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      font-family: var(--bf);
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(7px); }
+    }
+
+    /* ════════════════════════════════════════
+       SECTION SHELL
+    ════════════════════════════════════════ */
+    section { padding: clamp(4rem, 8vw, 7rem) clamp(1.5rem, 5vw, 3rem); }
+    .section-inner { max-width: 1160px; margin: 0 auto; }
+    .section-header { margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+    .section-title {
+      font-family: var(--tf);
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      font-weight: 400;
+      line-height: 1.2;
+      margin-top: .8rem;
+    }
+    .section-subtitle {
+      font-family: var(--bf);
+      font-size: clamp(1rem, 1.5vw, 1.2rem);
+      font-weight: 400;
+      color: var(--gold2);
+      letter-spacing: .08em;
+      margin-top: .6rem;
+      font-style: italic;
+    }
+
+    /* ════════════════════════════════════════
+       IL PROBLEMA — light
+    ════════════════════════════════════════ */
+    #problema { background: var(--cream); color: var(--dark); }
+    #problema .section-title { color: var(--dark); }
+    #problema .label { color: var(--gold2); }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5px;
+      background: rgba(20,29,49,.1);
+      border: 1.5px solid rgba(20,29,49,.1);
+    }
+    .problem-card {
+      background: var(--cream);
+      padding: 2.4rem 2rem;
+      position: relative;
+    }
+    .problem-num {
+      font-family: var(--tf);
+      font-size: 3.5rem;
+      font-weight: 400;
+      color: var(--gold);
+      opacity: .25;
+      line-height: 1;
+      margin-bottom: .8rem;
+    }
+    .problem-card h3 {
+      font-family: var(--tf);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: .8rem;
+    }
+    .problem-card p { font-size: 1.02rem; line-height: 1.8; color: #4a5568; }
+    .problem-gold-top {
+      position: absolute;
+      top: 0; left: 0;
+      width: 2.5rem;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    /* ════════════════════════════════════════
+       LA RISPOSTA — dark
+    ════════════════════════════════════════ */
+    #risposta { background: var(--dark2); }
+
+    .risposta-intro {
+      max-width: 720px;
+      font-family: var(--tf);
+      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+      line-height: 1.8;
+      color: var(--pearl);
+      margin-top: 1.2rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .risposta-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 0;
+      border-top: 1px solid rgba(212,175,55,.2);
+    }
+    .risposta-col {
+      padding: 2.8rem 2.4rem 2.8rem 0;
+      border-right: 1px solid rgba(212,175,55,.12);
+    }
+    .risposta-col:last-child { border-right: none; padding-right: 0; padding-left: 2.4rem; }
+    .risposta-col:nth-child(2) { padding-left: 2.4rem; }
+
+    .risposta-verb {
+      font-family: var(--tf);
+      font-size: 1.9rem;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: .5rem;
+    }
+    .risposta-verb span { color: var(--gold); font-style: italic; }
+    .risposta-col p { font-size: 1rem; line-height: 1.85; color: var(--pearl); opacity: .85; }
+
+    /* ════════════════════════════════════════
+       MANIFESTO — stellar bg + 30% overlay
+    ════════════════════════════════════════ */
+    #manifesto {
+      position: relative;
+      overflow: hidden;
+      background-image: var(--stellar);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    #manifesto::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, .30);
+      z-index: 1;
+    }
+    .manifesto-bg-symbol {
+      position: absolute;
+      right: -4rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 45vw;
+      max-width: 560px;
+      opacity: .12;
+      pointer-events: none;
+      user-select: none;
+      z-index: 2;
+    }
+    #manifesto .section-inner { position: relative; z-index: 3; }
+
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem 6rem;
+      align-items: start;
+    }
+    .manifesto-left { grid-column: 1; }
+    .manifesto-right { grid-column: 2; display: flex; flex-direction: column; gap: 2.8rem; }
+
+    .manifesto-title {
+      font-family: var(--tf);
+      font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--white);
+      margin-top: .8rem;
+      margin-bottom: .8rem;
+    }
+    .manifesto-claim {
+      font-family: var(--tf);
+      font-size: clamp(1rem, 1.6vw, 1.25rem);
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+      letter-spacing: .02em;
+    }
+    .manifesto-sub {
+      font-size: clamp(.95rem, 1.2vw, 1.08rem);
+      line-height: 1.85;
+      color: var(--pearl);
+      opacity: .85;
+      max-width: 440px;
+    }
+
+    .manifesto-principle { display: flex; gap: 1.8rem; align-items: flex-start; }
+    .principle-icon { flex-shrink: 0; width: 4rem; height: 4rem; }
+    .principle-icon img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .principle-name {
+      font-family: var(--tf);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: .4rem;
+    }
+    .principle-body p { font-size: clamp(.92rem, 1.1vw, 1.02rem); line-height: 1.8; color: var(--pearl); opacity: .85; }
+
+    /* ════════════════════════════════════════
+       COME LAVORIAMO — light
+    ════════════════════════════════════════ */
+    #metodo { background: var(--cream); color: var(--dark); }
+    #metodo .section-title { color: var(--dark); }
+    #metodo .label { color: var(--gold2); }
+
+    .metodo-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin-top: 3.5rem;
+      border-top: 1.5px solid rgba(20,29,49,.12);
+    }
+    .metodo-step {
+      padding: 2.8rem 2.4rem 2.8rem 0;
+      border-right: 1px solid rgba(20,29,49,.1);
+    }
+    .metodo-step:last-child { border-right: none; padding-right: 0; padding-left: 2.4rem; }
+    .metodo-step:nth-child(2) { padding-left: 2.4rem; }
+
+    .step-num {
+      font-family: var(--tf);
+      font-size: .8rem;
+      font-weight: 700;
+      color: var(--gold2);
+      letter-spacing: .15em;
+      margin-bottom: 1.2rem;
+    }
+    .step-title {
+      font-family: var(--tf);
+      font-size: 1.65rem;
+      font-weight: 400;
+      color: var(--dark);
+      margin-bottom: .8rem;
+    }
+    .step-text { font-size: 1rem; line-height: 1.85; color: #4a5568; }
+
+    /* ════════════════════════════════════════
+       PROGETTI — dark
+    ════════════════════════════════════════ */
+    #progetti { background: var(--dark2); }
+
+    .progetti-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5px;
+      background: rgba(212,175,55,.12);
+      border: 1.5px solid rgba(212,175,55,.12);
+      margin-top: 3rem;
+    }
+    .project-card {
+      background: var(--dark2);
+      padding: 2.6rem 2rem;
+      transition: background .25s;
+    }
+    .project-card:hover { background: var(--dark); }
+    .project-num {
+      font-family: var(--tf);
+      font-size: 4rem;
+      font-weight: 400;
+      color: var(--gold);
+      opacity: .2;
+      line-height: 1;
+      margin-bottom: .6rem;
+    }
+    .project-card h3 {
+      font-family: var(--tf);
+      font-size: 1.15rem;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+      line-height: 1.35;
+    }
+    .project-separator { width: 2rem; height: 1px; background: var(--gold); margin-bottom: 1.2rem; }
+    .project-card p { font-size: 1rem; line-height: 1.85; color: var(--pearl); opacity: .8; }
+
+    /* ════════════════════════════════════════
+       TEAM — light
+    ════════════════════════════════════════ */
+    #team { background: var(--cream); color: var(--dark); }
+    #team .section-title { color: var(--dark); }
+    #team .label { color: var(--gold2); }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .team-card { background: var(--white); border-top: 2px solid var(--gold); }
+    .team-avatar {
+      height: 180px;
+      background: var(--dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .team-initial {
+      font-family: var(--tf);
+      font-size: 4rem;
+      font-weight: 400;
+      color: var(--gold);
+      opacity: .6;
+    }
+    .team-info { padding: 1.6rem; }
+    .team-name {
+      font-family: var(--tf);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: .2rem;
+    }
+    .team-role {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold2);
+      margin-bottom: 1rem;
+    }
+    .team-bio { font-size: 1rem; line-height: 1.8; color: #4a5568; }
+
+    /* ════════════════════════════════════════
+       FAQ — white
+    ════════════════════════════════════════ */
+    #faq { background: var(--white); color: var(--dark); }
+    #faq .section-title { color: var(--dark); }
+    #faq .label { color: var(--gold2); }
+
+    .faq-list { max-width: 800px; margin-top: 3rem; }
+    .faq-item { border-bottom: 1px solid rgba(20,29,49,.1); }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-family: var(--tf);
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--dark);
+      line-height: 1.4;
+    }
+    .faq-q:hover { color: var(--gold2); }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 20px; height: 20px;
+      border: 1.5px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform .3s, background .3s;
+    }
+    .faq-icon svg { width: 8px; height: 8px; stroke: var(--gold); fill: none; stroke-width: 2.5; transition: transform .3s; }
+    .faq-item.open .faq-icon { background: var(--gold); }
+    .faq-item.open .faq-icon svg { stroke: var(--dark); transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .4s ease; }
+    .faq-a-inner { padding-bottom: 1.5rem; font-size: 1rem; line-height: 1.9; color: #4a5568; }
+    .faq-item.open .faq-a { max-height: 300px; }
+
+    /* ════════════════════════════════════════
+       CTA — stellar bg + 30% overlay
+    ════════════════════════════════════════ */
+    #contatti {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: clamp(5rem, 10vw, 9rem) 2rem;
+      background-image: var(--stellar);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    #contatti::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, .30);
+      z-index: 1;
+    }
+    .cta-symbol {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 65vw;
+      max-width: 660px;
+      opacity: .08;
+      pointer-events: none;
+      user-select: none;
+      z-index: 2;
+    }
+    .cta-inner { position: relative; z-index: 3; max-width: 700px; margin: 0 auto; }
+
+    .cta-title {
+      font-family: var(--tf);
+      font-size: clamp(2.4rem, 5.5vw, 5rem);
+      font-weight: 400;
+      line-height: 1.12;
+      color: var(--white);
+      margin-bottom: 1.4rem;
+    }
+    .cta-title em { font-style: italic; color: var(--gold); }
+    .cta-location {
+      font-size: .75rem;
+      font-family: var(--bf);
+      color: var(--pearl);
+      opacity: .5;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+    .cta-sub {
+      font-size: clamp(.9rem, 1.4vw, 1.05rem);
+      font-style: italic;
+      font-family: var(--tf);
+      color: var(--pearl);
+      opacity: .85;
+      margin-bottom: 1.6rem;
+      line-height: 1.7;
+    }
+    .cta-buttons { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      padding: 1rem 2.8rem;
+      background: var(--gold);
+      color: var(--dark);
+      font-family: var(--bf);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background .2s, transform .2s;
+    }
+    .btn-primary:hover { background: #c9a52e; transform: translateY(-2px); }
+    .btn-icon { width: 16px; height: 16px; }
+
+    /* ════════════════════════════════════════
+       FOOTER
+    ════════════════════════════════════════ */
+    footer {
+      background: #0d1422;
+      padding: 2.4rem 3rem;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 1.5rem 3rem;
+      border-top: 1px solid rgba(212,175,55,.12);
+    }
+    footer img { height: 48px; opacity: .75; }
+    .footer-legal { font-size: .72rem; color: var(--muted); line-height: 1.7; }
+    .footer-legal strong { color: var(--pearl); opacity: .6; font-weight: 600; }
+    .footer-copy { font-size: .72rem; color: var(--muted); text-align: right; line-height: 1.7; }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--gold); }
+    @media (max-width: 700px) {
+      footer { grid-template-columns: 1fr; text-align: center; }
+      .footer-copy { text-align: center; }
+    }
+
+    /* ════════════════════════════════════════
+       RESPONSIVE
+    ════════════════════════════════════════ */
+    /* ── Burger ── */
+    .burger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 36px;
+      height: 36px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      z-index: 200;
+    }
+    .burger span {
+      display: block;
+      height: 1.5px;
+      background: var(--pearl);
+      border-radius: 2px;
+      transition: transform .3s, opacity .3s, width .3s;
+      transform-origin: center;
+    }
+    .burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .burger.open span:nth-child(2) { opacity: 0; width: 0; }
+    .burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    /* ── Mobile menu overlay ── */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 29, 49, .97);
+      backdrop-filter: blur(16px);
+      z-index: 150;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.4rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .35s ease;
+    }
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+    .mobile-menu a {
+      font-family: var(--tf);
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--pearl);
+      text-decoration: none;
+      letter-spacing: .04em;
+      transition: color .2s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-menu-contact {
+      margin-top: 1rem;
+      font-family: var(--bf);
+      font-size: .8rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { display: none; }
+      .burger { display: flex; }
+      .mobile-menu { display: flex; }
+      .manifesto-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .manifesto-right { grid-column: 1; }
+      .metodo-steps { grid-template-columns: 1fr; }
+      .metodo-step, .metodo-step:nth-child(2), .metodo-step:last-child {
+        padding: 2rem 0; border-right: none;
+        border-bottom: 1px solid rgba(20,29,49,.1);
+      }
+      .risposta-cols { grid-template-columns: 1fr; }
+      .risposta-col, .risposta-col:nth-child(2), .risposta-col:last-child {
+        padding: 2rem 0; border-right: none;
+        border-bottom: 1px solid rgba(212,175,55,.12);
+      }
+    }
+    @media (max-width: 600px) {
+      #hero { padding: 7rem 1.5rem 4rem; }
+      section { padding: 3.5rem 1.5rem; }
+      .hero-symbol { width: 85vw; opacity: .35; right: -20%; top: 65%; }
+      #hero, #manifesto, #contatti {
+        background-attachment: scroll; /* disable parallax on mobile */
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ══ NAV ══════════════════════════════════════ -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#hero">
+      <img src="SVG/AIT - scritta colori su scuro con payoff.svg" alt="Aither — Marketing Etico">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#problema">Il problema</a></li>
+      <li><a href="#manifesto">Manifesto</a></li>
+      <li><a href="#progetti">Progetti</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contatti">Contattaci</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu principale">
+    <a href="#problema" class="mobile-link">Il problema</a>
+    <a href="#manifesto" class="mobile-link">Manifesto</a>
+    <a href="#progetti" class="mobile-link">Progetti</a>
+    <a href="#team" class="mobile-link">Team</a>
+    <a href="#faq" class="mobile-link">FAQ</a>
+    <a href="#contatti" class="mobile-link mobile-menu-contact">Contattaci →</a>
+  </div>
+
+
+  <!-- ══ HERO ══════════════════════════════════════ -->
+  <section id="hero">
+
+    <img class="hero-symbol"
+         src="SVG/AIT - logo colori su scuro.svg"
+         alt=""
+         aria-hidden="true">
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal">
+        <span>Marketing Etico</span>
+      </div>
+      <h1 class="hero-h1 reveal reveal-delay-1">
+        Il tuo marketing<br>
+        ti rappresenta<br>
+        <em>davvero?</em>
+      </h1>
+      <p class="hero-subline reveal reveal-delay-2">
+        Se hai qualche dubbio, probabilmente hai ragione.
+      </p>
+      <a href="#contatti" class="hero-cta reveal reveal-delay-3">
+        Contattaci
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <svg width="16" height="22" viewBox="0 0 16 22" fill="none"><rect x="1" y="1" width="14" height="20" rx="7" stroke="white" stroke-width="1.2"/><circle cx="8" cy="7" r="2" fill="white"/></svg>
+      <span>Scorri</span>
+    </div>
+  </section>
+
+
+  <!-- ══ IL PROBLEMA ═══════════════════════════════ -->
+  <section id="problema">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="gold-line"></span>
+        <h2 class="section-title">Non sei solo.</h2>
+        <p class="section-subtitle">In chi ti riconosci?</p>
+      </div>
+      <div class="problem-grid">
+
+        <div class="problem-card reveal">
+          <div class="problem-gold-top"></div>
+          <div class="problem-num">01</div>
+          <h3>Stai costruendo da zero</h3>
+          <p>Hai un'azienda con una visione chiara, ma <strong>l'identità di marketing non esiste ancora</strong> o è abbozzata. Non sai da dove partire — o hai paura di partire dal posto sbagliato.</p>
+        </div>
+
+        <div class="problem-card reveal reveal-delay-1">
+          <div class="problem-gold-top"></div>
+          <div class="problem-num">02</div>
+          <h3>Sei cresciuto in fretta</h3>
+          <p>La tua azienda è cresciuta per accumulo: loghi rifatti, toni di voce diversi, materiali scoordinati. <strong>Il brand esiste, ma racconta storie diverse</strong> a seconda di dove guardi.</p>
+        </div>
+
+        <div class="problem-card reveal reveal-delay-2">
+          <div class="problem-gold-top"></div>
+          <div class="problem-num">03</div>
+          <h3>Ce l'hai, ma non funziona</h3>
+          <p>Hai investito in marketing. Hai un'identità. Ma <strong>qualcosa non quadra — non converte, non convince</strong>, non rispecchia chi sei davvero. E non sai esattamente perché.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ LA RISPOSTA ════════════════════════════════ -->
+  <section id="risposta">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">Cosa facciamo</span>
+        <span class="gold-line"></span>
+        <h2 class="section-title">Costruiamo.<br>Consolidiamo.<br>Ottimizziamo.</h2>
+      </div>
+      <p class="risposta-intro reveal">
+        Crediamo che la tecnologia debba stare al servizio dell'uomo, non il contrario.
+        Utilizziamo l'intelligenza artificiale e gli strumenti digitali più avanzati perché ci permettono
+        di dare più valore a ciò che conta davvero: la persona, la relazione, il business reale.
+        Non lavoriamo <em>per</em> la tecnologia — la usiamo con misura ed etica, senza abusarne,
+        solo per amplificare quello che siamo in grado di costruire insieme a voi.
+      </p>
+      <div class="risposta-cols">
+        <div class="risposta-col reveal">
+          <h3 class="risposta-verb"><span>Costruiamo</span></h3>
+          <p>Per chi parte da zero: definiamo ogni elemento dell'identità di marketing — <strong>strategia, posizionamento, brand identity</strong>, linguaggio, strumenti. Una base solida che dura nel tempo.</p>
+        </div>
+        <div class="risposta-col reveal reveal-delay-1">
+          <h3 class="risposta-verb"><span>Consolidiamo</span></h3>
+          <p>Per chi ha un'identità frammentata: raccogliamo, unifichiamo e rendiamo coerente tutto quello che esiste. Il risultato è <strong>un brand che racconta una sola storia</strong>, su ogni canale.</p>
+        </div>
+        <div class="risposta-col reveal reveal-delay-2">
+          <h3 class="risposta-verb"><span>Ottimizziamo</span></h3>
+          <p>Per chi ha già un sistema ma non funziona come dovrebbe: analizziamo, correggiamo e potenziamo. <strong>Con dati, con strategia</strong> — e con l'onestà di dire cosa non sta funzionando.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ MANIFESTO ══════════════════════════════════ -->
+  <section id="manifesto">
+    <img class="manifesto-bg-symbol"
+         src="SVG/AIT - logo colori su scuro.svg"
+         alt=""
+         aria-hidden="true">
+    <div class="section-inner">
+      <div class="manifesto-grid">
+        <div class="manifesto-left reveal">
+          <span class="label">Il manifesto</span>
+          <span class="gold-line" style="margin-top:.8rem"></span>
+          <h2 class="manifesto-title">Non siamo un'agenzia.<br>Siamo un metodo.</h2>
+          <p class="manifesto-claim">Questo è il nostro Aither.</p>
+          <p class="manifesto-sub">Il simbolo di Aither racchiude tre principi che guidano ogni nostra azione e che danno valore concreto al rapporto di lavoro — distinguendoci da chiunque altro nel settore.</p>
+        </div>
+        <div class="manifesto-right">
+          <div class="manifesto-principle reveal reveal-delay-1">
+            <span class="principle-icon">
+              <img src="SVG/Triangolo Bianco aither.svg" alt="">
+            </span>
+            <div class="principle-body">
+              <p class="principle-name">Il Triangolo — Rigore</p>
+              <p>Il marketing è un'architettura. <strong>Ogni decisione ha una logica, ogni azione è misurabile.</strong> Strategia, struttura e direzione: niente è lasciato al caso.</p>
+            </div>
+          </div>
+          <div class="manifesto-principle reveal reveal-delay-2">
+            <span class="principle-icon">
+              <img src="SVG/Cerchio Bianco aither.svg" alt="">
+            </span>
+            <div class="principle-body">
+              <p class="principle-name">Il Cerchio — Etica</p>
+              <p>Rispettiamo ogni attore coinvolto: il vostro team, i vostri clienti, chi collabora con noi. <strong>Il successo non si costruisce a scapito di qualcuno.</strong></p>
+            </div>
+          </div>
+          <div class="manifesto-principle reveal reveal-delay-3">
+            <span class="principle-icon">
+              <img src="SVG/AIT - logo colori su scuro.svg" alt="">
+            </span>
+            <div class="principle-body">
+              <p class="principle-name">L'Aithér — Unione</p>
+              <p><strong>Integriamo intelligenza artificiale e giudizio umano.</strong> Siamo più veloci grazie alla tecnologia, più profondi grazie all'esperienza. La quintessenza del marketing moderno.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ COME LAVORIAMO ═════════════════════════════ -->
+  <section id="metodo">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">Il metodo</span>
+        <span class="gold-line"></span>
+        <h2 class="section-title">Tre passi.<br>Nessuna sorpresa.</h2>
+      </div>
+      <div class="metodo-steps">
+        <div class="metodo-step reveal">
+          <p class="step-num">01</p>
+          <h3 class="step-title">Ascoltiamo</h3>
+          <p class="step-text">Prima di qualsiasi proposta, studiamo la vostra realtà: settore, storia, team, obiettivi, problemi reali. Nessuna soluzione precotta — mai.</p>
+        </div>
+        <div class="metodo-step reveal reveal-delay-1">
+          <p class="step-num">02</p>
+          <h3 class="step-title">Progettiamo</h3>
+          <p class="step-text">Una strategia su misura, con obiettivi chiari e strumenti scelti con criterio. Risultati misurabili, non promesse. Ogni decisione è spiegata e condivisa.</p>
+        </div>
+        <div class="metodo-step reveal reveal-delay-2">
+          <p class="step-num">03</p>
+          <h3 class="step-title">Affianchiamo</h3>
+          <p class="step-text">Non consegniamo un documento e spariamoL restiamo al vostro fianco nel tempo. Il valore si costruisce insieme, passo dopo passo, con piena trasparenza.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ PROGETTI ═══════════════════════════════════ -->
+  <section id="progetti">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">Progetti</span>
+        <span class="gold-line"></span>
+        <h2 class="section-title">Risultati concreti.</h2>
+      </div>
+      <div class="progetti-grid">
+
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <h3>Consolidamento dell'identità e team marketing interno</h3>
+          <div class="project-separator"></div>
+          <p>Alcune aziende non hanno bisogno di ripartire da zero — hanno bisogno di dare <strong>ordine e direzione</strong> a quello che esiste già. In diversi progetti abbiamo affiancato il cliente nella consolidazione dell'identità di marketing e, dove richiesto, nella <strong>costruzione di un team interno formato e autonomo</strong>. Il risultato: know-how che rimane in azienda, meno dipendenza da agenzie improvvisate, e le competenze per gestire — con consapevolezza — chi si porta in casa nelle fasi di crescita.</p>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-num">02</div>
+          <h3>Field marketing etico su scala nazionale</h3>
+          <div class="project-separator"></div>
+          <p>Il field marketing tradizionale funziona su una logica di volume: tanti promoter, poco formati, pagati il minimo. Il risultato è alto turnover, scarsa motivazione e un brand rappresentato male sul campo. Esiste un approccio diverso: <strong>selezione attenta, formazione mirata, retribuzione equa</strong> e libertà organizzativa. Le persone trattate bene lavorano meglio, restano più a lungo e portano il messaggio con coerenza. Su scala nazionale, la differenza si vede — nei numeri e nella qualità del contatto.</p>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-num">03</div>
+          <h3>Unificazione dati e strategie di campo</h3>
+          <div class="project-separator"></div>
+          <p>Quando i dati clienti vivono su sistemi diversi che non si parlano, non è solo un problema tecnico — è un problema strategico. Diventa impossibile capire chi hai di fronte, come si comporta, come raggiungerlo con precisione. Lavorare sull'unificazione dei dati e sulla <strong>costruzione di una visione unica del pubblico</strong> sblocca qualcosa: campagne più mirate, contatto diretto efficace, affluenza misurabile. E soprattutto uno strumento che l'azienda può continuare a usare in autonomia, nel tempo.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ TEAM ═══════════════════════════════════════ -->
+  <section id="team">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">Il team</span>
+        <span class="gold-line"></span>
+        <h2 class="section-title">Tre prospettive.<br>Una direzione.</h2>
+      </div>
+      <div class="team-grid">
+
+        <div class="team-card reveal">
+          <div class="team-avatar">
+            <span class="team-initial">G</span>
+          </div>
+          <div class="team-info">
+            <p class="team-name">Gabriele</p>
+            <p class="team-role">Business Development</p>
+            <p class="team-bio">Esperienza nel marketing di grandi aziende e forte orientamento commerciale. Lettura rapida delle problematiche di business. Punto di riferimento per la strategia e lo sviluppo di nuove partnership.</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar">
+            <span class="team-initial">M</span>
+          </div>
+          <div class="team-info">
+            <p class="team-name">Mattia</p>
+            <p class="team-role">Operations & Ethics</p>
+            <p class="team-bio">Formazione giuridica con forte sensibilità etica. Responsabile delle attività di campo: selezione e gestione promoter, analisi dati, studio e ottimizzazione delle strategie operative sul territorio.</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar">
+            <span class="team-initial">F</span>
+          </div>
+          <div class="team-info">
+            <p class="team-name">Fabio</p>
+            <p class="team-role">Brand Design & Strategy</p>
+            <p class="team-bio">Oltre vent'anni di esperienza nel brand design. Ha fondato e guidato un brand di pelletteria europeo, impostato uffici marketing e formato team di designer. Coordina comunicazione visiva, brand identity e produzione contenuti.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ FAQ ════════════════════════════════════════ -->
+  <section id="faq">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">Domande frequenti</span>
+        <span class="gold-line"></span>
+        <h2 class="section-title">Le domande<br>che probabilmente hai.</h2>
+      </div>
+      <div class="faq-list reveal">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Cosa vi distingue da un'agenzia di marketing tradizionale?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Non vendiamo servizi o pacchetti. Costruiamo una relazione strategica: capiamo il business in profondità, progettiamo su misura, affianchiamo nel tempo. Il valore che aggiungiamo è umano prima ancora che tecnico — e utilizziamo l'intelligenza artificiale per essere più veloci senza perdere profondità.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Con che tipo di aziende lavorate?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Realtà di livello medio-alto, serie e orientate al risultato. Imprenditori e manager che cercano profondità di analisi e una relazione professionale di qualità — non solo esecuzione. Non lavoriamo con chiunque: scegliamo i nostri partner con cura.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Come si struttura il primo contatto?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Una conversazione. Niente brief formali, niente moduli da compilare. Ci raccontate la vostra realtà, noi vi raccontiamo come potremmo lavorare insieme. Poi decidiamo entrambi se ha senso andare avanti.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Come integrate l'intelligenza artificiale nel vostro lavoro?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Come strumento, non come sostituto. Utilizziamo l'AI per essere più veloci nell'analisi e più precisi nella produzione — ma la utilizziamo con misura ed etica. Le decisioni strategiche e relazionali rimangono sempre umane: è lì che si costruisce il vero valore.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Cosa significa avere un'identità di brand frammentata?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Significa materiali visivi non coerenti, toni di voce diversi su canali diversi, messaggi che cambiano a seconda di chi li ha scritti. Succede spesso alle aziende che crescono velocemente senza una strategia di brand definita — ed è uno dei problemi che risolviamo più spesso.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Quanto dura tipicamente una collaborazione?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Dipende dal progetto, e non esistono formule standard. Quello che possiamo dirvi è che il nostro obiettivo non è tenervi legati a noi: vogliamo darvi strumenti e competenze per crescere in autonomia. Se facciamo bene il nostro lavoro, alla fine avrete meno bisogno di noi — e questo, per noi, è un successo. Se nel frattempo si crea un bel feeling e volete continuare il percorso insieme, siamo qui: con nuovi progetti, consulenze strategiche o un affiancamento operativo nel tempo.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Operate solo in Italia?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Prevalentemente in Italia, ma la natura del nostro lavoro — strategia, formazione, consulenza — ci permette di lavorare con realtà in tutta Europa.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Siete la scelta giusta per tutti?
+            <span class="faq-icon"><svg viewBox="0 0 10 10"><line x1="5" y1="1" x2="5" y2="9"/><line x1="1" y1="5" x2="9" y2="5"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">No. Se cercate un'agenzia che esegua in fretta senza troppe domande, non siamo noi. Se volete costruire qualcosa di solido con qualcuno che si prende cura davvero della vostra realtà — e che ha il coraggio di dirvi quando qualcosa non funziona — probabilmente sì.</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ CTA ════════════════════════════════════════ -->
+  <section id="contatti">
+    <img class="cta-symbol"
+         src="SVG/AIT - logo colori su scuro.svg"
+         alt=""
+         aria-hidden="true">
+    <div class="cta-inner">
+      <p class="label reveal" style="margin-bottom:1.2rem">Inizia da qui</p>
+      <h2 class="cta-title reveal reveal-delay-1">
+        Costruiamo<br><em>qualcosa insieme.</em>
+      </h2>
+      <p class="cta-sub reveal reveal-delay-2">
+        Il primo passo è una conversazione.<br>
+        Raccontateci la vostra realtà — il resto viene da sé.
+      </p>
+      <p class="cta-location reveal reveal-delay-3">Forlì · Italia · hello@aither.it</p>
+      <div class="cta-buttons reveal reveal-delay-3">
+        <a href="mailto:hello@aither.it?subject=Ciao%2C%20vi%20contatto%20dal%20vostro%20sito%20internet." class="btn-primary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <polyline points="2,4 12,13 22,4"/>
+          </svg>
+          Contattaci
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ FOOTER ═════════════════════════════════════ -->
+  <footer>
+    <img src="SVG/AIT - scritta colori su scuro con payoff.svg" alt="Aither">
+    <div class="footer-legal">
+      <strong>Aither srls</strong><br>
+      Via Giorgio Regnoli 10A · 47121 Forlì (FC)<br>
+      P.IVA 04725290409
+    </div>
+    <div class="footer-copy">
+      © 2026 Aither srls<br>
+      <a href="https://aither.it">aither.it</a>
+    </div>
+  </footer>
+
+
+  <!-- ══ JS ═════════════════════════════════════════ -->
+  <script>
+    // Burger menu
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    burger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      burger.classList.toggle('open', isOpen);
+      burger.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Sticky nav
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => observer.observe(el));
+
+    // Hero reveals on load
+    document.querySelectorAll('#hero .reveal').forEach((el, i) => {
+      setTimeout(() => el.classList.add('visible'), 200 + i * 160);
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+        btn.setAttribute('aria-expanded', String(!isOpen));
+      });
+    });
+  </script>
+
+</body>
+</html>
